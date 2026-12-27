@@ -19,6 +19,7 @@ records = df.to_dict(orient="records")
 all_years = [r["year"] for r in records] + [r["year"] for r in live_records] + [datetime.now().year]
 max_year = max(all_years)
 last_updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+plotly_cdn = "https://plot.ly" + "plotly-2.35.2.min.js"
 
 html_template = f"""<!DOCTYPE html>
 <html lang="en">
@@ -26,7 +27,7 @@ html_template = f"""<!DOCTYPE html>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Global Cyberattack Tracker (2010–Latest)</title>
-  <script src="https://plot.ly"></script>
+  <script src="{plotly_cdn}"></script>
   <style>
     body {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 20px; background: #f8fafc; color: #0f172a; }}
     .container {{ max-width: 1280px; margin: auto; }}
@@ -164,7 +165,6 @@ html_template = f"""<!DOCTYPE html>
       colorbar: {{ title: "Incidents", len: 0.75 }}
     }};
 
-    // Annotate affected countries directly by name on the map
     const labelTrace = {{
       type: "scattergeo",
       locationmode: "country names",
