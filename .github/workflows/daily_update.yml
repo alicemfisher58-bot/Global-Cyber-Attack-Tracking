@@ -21,7 +21,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: pip install pandas requests plotly
 
       - name: Run live data & map scripts
         run: |
@@ -33,4 +33,4 @@ jobs:
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
           git add data/ index.html
-          git diff --quiet && git 
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Daily automated cyberattack data & map update" && git push)
