@@ -104,8 +104,8 @@ html_template = f"""<!DOCTYPE html>
 </div>
 
 <script>
-  const incidents = {json.dumps(records)};
-  const liveFeed = {json.dumps(live_records)};
+ const incidents = {json.dumps(records).replace("</", "<\\/")};
+  const liveFeed = {json.dumps(live_records).replace("</", "<\\/")};
   const maxYear = {max_year};
   let filteredIncidents = [];
 
