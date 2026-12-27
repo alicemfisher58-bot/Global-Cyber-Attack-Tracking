@@ -233,7 +233,7 @@ html_template = f"""<!DOCTYPE html>
     const rows = [headers.join(",")].concat(
       filteredIncidents.map(r => headers.map(h => `"${{String(r[h] ?? "").replace(/"/g, '""')}}"`).join(","))
     );
-    const blob = new Blob([rows.join("\n")], {{ type: "text/csv" }});
+    const blob = new Blob([rows.join(String.fromCharCode(10))], {{ type: "text/csv" }});
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = `cyberattacks_${{startSel.value}}_to_latest.csv`;
