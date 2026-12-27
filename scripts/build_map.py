@@ -20,7 +20,8 @@ all_years = [r["year"] for r in records] + [r["year"] for r in live_records] + [
 max_year = max(all_years)
 last_updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 plotly_src = "".join(["https://", "cdn.plot.ly/", "plotly-2.35.2.min.js"])
-
+records_json = json.dumps(records).replace("</", "<\\/")
+live_json = json.dumps(live_records).replace("</", "<\\/")
 html_template = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -104,8 +105,8 @@ html_template = f"""<!DOCTYPE html>
 </div>
 
 <script>
- const incidents = {json.dumps(records).replace("</", "<\\/")};
-  const liveFeed = {json.dumps(live_records).replace("</", "<\\/")};
+ const incidents = {records_json};
+  const liveFeed = {live_json};
   const maxYear = {max_year};
   let filteredIncidents = [];
 
