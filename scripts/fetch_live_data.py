@@ -2,7 +2,7 @@ import os
 import pandas as pd
 import requests
 
-URL = "https://cisa.gov"
+URL = "https://cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json path"
 
 response = requests.get(URL)
 response.raise_for_status()
