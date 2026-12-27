@@ -1,0 +1,113 @@
+date,target,country,sector,attack_type,threat_actor,records_affected,source_url
+2010-01-12,Google & 20+ Tech Firms (Operation Aurora),USA,Technology,Spear Phishing/Zero-Day,Elderwood Group,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2010-06-01,Natanz Nuclear Facility,Iran,Energy/Government,Malware/Worm,Stuxnet,0,https://www.cfr.org/cyber-operations/
+2011-03-17,RSA Security,USA,Cybersecurity,Spear Phishing,APT1,0,https://www.cfr.org/cyber-operations/
+2011-04-17,Sony PlayStation Network,Global,Entertainment,Data Breach,Unknown,77000000,https://privacyrights.org/data-breaches
+2011-06-09,Citigroup,USA,Financial Services,Web Application Exploit,Unknown,360000,https://privacyrights.org/data-breaches
+2011-07-11,US Department of Defense Contractor,USA,Defense,Network Intrusion,Unknown,24000,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2011-08-03,Operation Shady RAT Victims,Global,Government/Defense,Network Intrusion,APT1,0,https://www.cfr.org/cyber-operations/
+2011-09-03,DigiNotar,Netherlands,Technology,Certificate Authority Compromise,Unknown,0,https://eurepoc.eu/database/
+2012-03-30,Global Payments,USA,Financial Services,Network Intrusion,Unknown,1500000,https://privacyrights.org/data-breaches
+2012-05-28,Flame Malware Targets,Middle East,Government/Energy,Espionage Malware,Unknown,0,https://www.cfr.org/cyber-operations/
+2012-06-05,LinkedIn,USA,Technology,Data Breach,Unknown,167000000,https://privacyrights.org/data-breaches
+2012-08-15,Saudi Aramco,Saudi Arabia,Energy,Wiper Malware,Cutting Sword of Justice (Shamoon),0,https://www.cfr.org/cyber-operations/
+2012-09-18,US Major Banks (Operation Ababil),USA,Financial Services,DDoS,Izz ad-Din al-Qassam Cyber Fighters,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2013-03-20,South Korean Banks & Broadcasters (DarkSeoul),South Korea,Financial/Media,Wiper Malware,Lazarus Group,0,https://www.cfr.org/cyber-operations/
+2013-08-01,Yahoo (First Breach),USA,Technology,Data Breach,Russian Intelligence/FSB,3000000000,https://privacyrights.org/data-breaches
+2013-10-03,Adobe Systems,USA,Technology,Data Breach,Unknown,153000000,https://privacyrights.org/data-breaches
+2013-11-27,Target Corporation,USA,Retail,Point-of-Sale Malware,Unknown,110000000,https://privacyrights.org/data-breaches
+2014-01-10,Neiman Marcus,USA,Retail,Point-of-Sale Malware,Unknown,1100000,https://privacyrights.org/data-breaches
+2014-05-21,eBay,USA,Retail/Technology,Credential Compromise,Unknown,145000000,https://privacyrights.org/data-breaches
+2014-08-18,Community Health Systems,USA,Healthcare,Heartbleed Exploit,APT18,4500000,https://privacyrights.org/data-breaches
+2014-09-02,Home Depot,USA,Retail,Point-of-Sale Malware,Unknown,56000000,https://privacyrights.org/data-breaches
+2014-10-02,JPMorgan Chase,USA,Financial Services,Data Breach,Unknown,83000000,https://privacyrights.org/data-breaches
+2014-11-24,Sony Pictures Entertainment,USA,Media/Entertainment,Data Breach/Wiper,Lazarus Group,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2014-12-01,German Steel Mill,Germany,Manufacturing,Spear Phishing/ICS Sabotage,Unknown,0,https://eurepoc.eu/database/
+2015-02-04,Anthem Inc.,USA,Healthcare,Spear Phishing,APT10,78800000,https://privacyrights.org/data-breaches
+2015-02-15,Carbanak Banking Heist,Global,Financial Services,Spear Phishing/Malware,Carbanak,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2015-04-08,TV5Monde,France,Media,Network Intrusion,APT28 (Fancy Bear),0,https://www.cfr.org/cyber-operations/
+2015-05-01,German Bundestag,Germany,Government,Spear Phishing,APT28 (Fancy Bear),0,https://eurepoc.eu/database/
+2015-06-04,US Office of Personnel Management (OPM),USA,Government,Network Intrusion,APT10,21500000,https://www.cfr.org/cyber-operations/
+2015-07-15,Ashley Madison,Canada/Global,Technology,Data Breach/Extortion,The Impact Team,32000000,https://privacyrights.org/data-breaches
+2015-10-21,TalkTalk,UK,Telecommunications,SQL Injection,Unknown,157000,https://eurepoc.eu/database/
+2015-12-23,Ukrainian Power Grid,Ukraine,Energy,Spear Phishing/ICS Sabotage,Sandworm,0,https://www.cfr.org/cyber-operations/
+2016-02-04,Bangladesh Bank Heist,Bangladesh,Financial Services,SWIFT Network Compromise,Lazarus Group,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2016-03-19,Democratic National Committee (DNC),USA,Politics/Government,Spear Phishing,APT28 & APT29,0,https://www.cfr.org/cyber-operations/
+2016-08-13,NSA Equation Group Leak (Shadow Brokers),USA,Government/Defense,Data Breach/Leak,Shadow Brokers,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2016-10-21,Dyn DNS,USA,Technology,DDoS (Mirai Botnet),Unknown,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2016-11-01,Uber,USA,Transportation/Tech,Credential Compromise,Unknown,57000000,https://privacyrights.org/data-breaches
+2016-11-27,San Francisco Municipal Transportation Agency,USA,Transportation,Ransomware,Unknown,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2016-12-17,Ukrainian Power Grid (Industroyer),Ukraine,Energy,ICS Malware,Sandworm,0,https://www.cfr.org/cyber-operations/
+2017-05-12,NHS & Global Organizations (WannaCry),UK/Global,Healthcare/Multiple,Ransomware,Lazarus Group,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2017-06-27,Maersk & Global Firms (NotPetya),Ukraine/Global,Shipping/Multiple,Wiper Malware,Sandworm,0,https://www.cfr.org/cyber-operations/
+2017-07-29,Equifax,USA,Financial Services,Web Application Exploit,PLA Unit 54790,147900000,https://privacyrights.org/data-breaches
+2017-08-01,Petro Rabigh (Triton/Trisis),Saudi Arabia,Energy,ICS Safety System Malware,TEMP.Veles,0,https://www.cfr.org/cyber-operations/
+2017-10-09,CCleaner Supply Chain Attack,Global,Technology,Supply Chain Compromise,APT17,2270000,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2018-02-09,PyeongChang Winter Olympics (Olympic Destroyer),South Korea,Sports/Events,Wiper Malware,Sandworm,0,https://www.cfr.org/cyber-operations/
+2018-03-22,City of Atlanta,USA,Government,Ransomware,SamSam,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2018-04-01,Under Armour (MyFitnessPal),USA,Retail/Health,Data Breach,Unknown,150000000,https://privacyrights.org/data-breaches
+2018-08-21,British Airways,UK,Aviation,Web Skimming (Magecart),Magecart,500000,https://eurepoc.eu/database/
+2018-09-28,Facebook,USA,Technology,Zero-Day Exploit,Unknown,50000000,https://privacyrights.org/data-breaches
+2018-11-30,Marriott International (Starwood),USA,Hospitality,Data Breach,APT10,500000000,https://privacyrights.org/data-breaches
+2019-03-19,Norsk Hydro,Norway,Manufacturing/Energy,Ransomware,LockerGoga,0,https://eurepoc.eu/database/
+2019-03-25,ASUS Live Update Utility,Global,Technology,Supply Chain Compromise,APT41,1000000,https://www.cfr.org/cyber-operations/
+2019-05-07,City of Baltimore,USA,Government,Ransomware,RobbinHood,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2019-07-19,Capital One,USA,Financial Services,Cloud Misconfiguration,Paige Thompson,106000000,https://privacyrights.org/data-breaches
+2019-08-16,Texas Local Governments (22 Municipalities),USA,Government,Ransomware,REvil,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2019-12-31,Travelex,UK,Financial Services,Ransomware,REvil,0,https://eurepoc.eu/database/
+2020-02-10,Estee Lauder,USA,Retail,Database Exposure,Unknown,440000000,https://privacyrights.org/data-breaches
+2020-05-19,EasyJet,UK,Aviation,Data Breach,Unknown,9000000,https://eurepoc.eu/database/
+2020-06-01,Blackbaud,USA,Technology,Ransomware,Unknown,13000000,https://privacyrights.org/data-breaches
+2020-07-15,Twitter VIP Accounts,USA,Technology,Social Engineering,Graham Ivan Clark et al.,130,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2020-07-23,Garmin,USA,Technology,Ransomware,Evil Corp (WastedLocker),0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2020-09-10,Dusseldorf University Hospital,Germany,Healthcare,Ransomware,DoppelPaymer,0,https://eurepoc.eu/database/
+2020-09-27,Universal Health Services (UHS),USA,Healthcare,Ransomware,Ryuk,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2020-12-08,FireEye,USA,Cybersecurity,Network Intrusion,APT29 (Cozy Bear),0,https://www.cfr.org/cyber-operations/
+2020-12-13,SolarWinds & US Agencies,USA,Technology/Government,Supply Chain Compromise,APT29 (Cozy Bear),18000,https://www.cfr.org/cyber-operations/
+2021-01-06,Microsoft Exchange Server (Hafnium),Global,Technology,Zero-Day Exploit,Hafnium,250000,https://www.cfr.org/cyber-operations/
+2021-02-05,Oldsmar Water Treatment Plant,USA,Water/Critical Infrastructure,Remote Access Compromise,Unknown,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2021-03-19,CNA Financial,USA,Financial Services,Ransomware,Phoenix CryptoLocker,75000,https://privacyrights.org/data-breaches
+2021-05-07,Colonial Pipeline,USA,Energy,Ransomware,DarkSide,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2021-05-14,Ireland Health Service Executive (HSE),Ireland,Healthcare,Ransomware,Conti,0,https://eurepoc.eu/database/
+2021-05-30,JBS Foods,USA/Global,Agriculture/Food,Ransomware,REvil,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2021-07-02,Kaseya VSA,Global,Technology,Supply Chain Ransomware,REvil,1500,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2021-08-16,T-Mobile,USA,Telecommunications,API Exploit,John Binns,76600000,https://privacyrights.org/data-breaches
+2021-12-09,Log4j (Log4Shell) Global Exploitation,Global,Technology,Zero-Day Exploit,Multiple State & Criminal,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2022-01-14,Ukrainian Government Websites (WhisperGate),Ukraine,Government,Wiper Malware,Sandworm,0,https://www.cfr.org/cyber-operations/
+2022-02-24,Viasat KA-SAT Satellite Network,Ukraine/Europe,Telecommunications,Wiper Malware (AcidRain),Sandworm,0,https://eurepoc.eu/database/
+2022-03-23,Ronin Network (Axie Infinity),Global,Cryptocurrency,Social Engineering,Lazarus Group,0,https://www.cfr.org/cyber-operations/
+2022-04-17,Costa Rica Government,Costa Rica,Government,Ransomware,Conti,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2022-09-15,Uber,USA,Transportation/Tech,MFA Fatigue/Social Engineering,Lapsus$,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2022-09-18,Rockstar Games,UK/USA,Entertainment,Social Engineering,Lapsus$,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2022-09-22,Optus,Australia,Telecommunications,API Exploit,Unknown,9800000,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2022-10-13,Medibank,Australia,Healthcare,Credential Compromise,REvil Affiliates,9700000,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2023-01-31,ION Trading UK,UK/Global,Financial Services,Ransomware,LockBit,0,https://eurepoc.eu/database/
+2023-02-06,DISH Network,USA,Telecommunications,Ransomware,Black Basta,300000,https://privacyrights.org/data-breaches
+2023-03-29,3CX Desktop App,Global,Technology,Supply Chain Compromise,Lazarus Group,600000,https://www.cfr.org/cyber-operations/
+2023-05-24,Volt Typhoon Critical Infrastructure Intrusion,USA,Critical Infrastructure,Living-off-the-Land,Volt Typhoon,0,https://www.cfr.org/cyber-operations/
+2023-05-29,MOVEit Transfer Victims,Global,Multiple,Zero-Day Exploit,Cl0p,95000000,https://eurepoc.eu/database/
+2023-07-11,Microsoft Exchange Online (Storm-0558),USA/Europe,Government/Technology,Token Forgery,Storm-0558,0,https://www.cfr.org/cyber-operations/
+2023-09-10,MGM Resorts International,USA,Hospitality,Social Engineering/Ransomware,Scattered Spider / ALPHV,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2023-10-06,23andMe,USA,Healthcare/Biotech,Credential Stuffing,Golem,6900000,https://privacyrights.org/data-breaches
+2023-10-29,Boeing,USA,Aerospace/Defense,Ransomware,LockBit,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2023-11-08,ICBC Financial Services,USA/China,Financial Services,Ransomware,LockBit,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2023-11-10,DP World Australia,Australia,Shipping/Logistics,Network Intrusion,Unknown,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2023-12-12,Kyivstar,Ukraine,Telecommunications,Wiper/Network Destruction,Sandworm,24000000,https://eurepoc.eu/database/
+2024-01-12,Microsoft Corporate Executives (Midnight Blizzard),USA,Technology,Password Spray,APT29 (Midnight Blizzard),0,https://www.cfr.org/cyber-operations/
+2024-02-21,Change Healthcare,USA,Healthcare,Ransomware,ALPHV/BlackCat,100000000,https://privacyrights.org/data-breaches
+2024-04-15,AT&T Call & Text Logs,USA,Telecommunications,Cloud Data Breach,ShinyHunters,109000000,https://privacyrights.org/data-breaches
+2024-04-28,Snowflake Customer Environments,Global,Technology,Credential Theft,UNC5537,560000000,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2024-05-08,Ascension Health,USA,Healthcare,Ransomware,Black Basta,5600000,https://privacyrights.org/data-breaches
+2024-06-03,Synnovis (UK NHS Pathology),UK,Healthcare,Ransomware,Qilin,0,https://eurepoc.eu/database/
+2024-06-19,CDK Global,USA,Automotive/Software,Ransomware,BlackSuit,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2024-08-01,National Public Data,USA,Data Broker,Data Breach,USDoD,2900000000,https://privacyrights.org/data-breaches
+2024-10-05,US Telecom Wiretap Systems (Salt Typhoon),USA,Telecommunications,Network Intrusion,Salt Typhoon,0,https://www.cfr.org/cyber-operations/
+2024-10-08,Internet Archive,USA,Nonprofit/Technology,DDoS & Data Breach,BlackMeta,31000000,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+2024-12-30,US Treasury Department (BeyondTrust),USA,Government,Supply Chain/API Compromise,Silk Typhoon,0,https://www.cfr.org/cyber-operations/
+2025-02-21,Bybit Cryptocurrency Exchange,UAE/Global,Cryptocurrency,Supply Chain/Wallet Compromise,Lazarus Group,0,https://www.cfr.org/cyber-operations/
+2025-04-22,Marks & Spencer,UK,Retail,Social Engineering/Ransomware,Scattered Spider,0,https://eurepoc.eu/database/
+2025-05-15,Coinbase Customer Support Breach,USA,Cryptocurrency,Insider Bribery/Social Engineering,Unknown,69000,https://privacyrights.org/data-breaches
+2025-06-18,Nobitex Cryptocurrency Exchange,Iran,Cryptocurrency,Network Intrusion,Predatory Sparrow,0,https://www.cfr.org/cyber-operations/
+2025-07-20,Microsoft SharePoint ToolShell Zero-Day,Global,Technology/Government,Zero-Day Exploit,Linen Typhoon & Violet Typhoon,0,https://www.cfr.org/cyber-operations/
+2025-09-01,Jaguar Land Rover,UK,Automotive/Manufacturing,Ransomware/Network Intrusion,Unknown,0,https://eurepoc.eu/database/
+2026-01-15,US Federal Agency Cloud Environments,USA,Government,Zero-Day Exploit,Unknown,0,https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
