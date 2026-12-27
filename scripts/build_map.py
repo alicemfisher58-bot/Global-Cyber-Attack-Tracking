@@ -531,7 +531,7 @@ html_template = f"""<!DOCTYPE html>
         "<td><strong>" + lookupAffiliation(name) + "</strong></td>" +
         "<td>" + info.count + "</td>" +
         "<td>" + sectorList + " (e.g., " + info.samples.join(", ") + ")</td>" +
-        "<td><button class='secondary' style='padding:4px 8px;font-size:12px;' onclick=\"filterByTerm('" + safeName + "')\">View Attacks</button></td>" +
+        "<td><button class='secondary' style='padding:4px 8px;font-size:12px;' data-actor='" + safeName + "' onclick='filterByTerm(this.dataset.actor)'>View Attacks</button></td>" +
       "</tr>";
     }}).join("");
 
