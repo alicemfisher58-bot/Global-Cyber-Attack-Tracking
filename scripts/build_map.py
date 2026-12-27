@@ -19,7 +19,7 @@ records = df.to_dict(orient="records")
 all_years = [r["year"] for r in records] + [r["year"] for r in live_records] + [datetime.now().year]
 max_year = max(all_years)
 last_updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-plotly_src = "".join(["https://", "cdn.plot.ly/", "plotly-2.35.2.min.js"])
+plotly_src = "https://" + "cdn.plot.ly" + "/plotly-2.35.2.min.js"
 records_json = json.dumps(records).replace("</", "<\\/")
 live_json = json.dumps(live_records).replace("</", "<\\/")
 html_template = f"""<!DOCTYPE html>
